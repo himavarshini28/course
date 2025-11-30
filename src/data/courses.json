@@ -1,0 +1,115 @@
+[
+  {
+    "id": "1",
+    "title": "Full Stack Web Development Bootcamp",
+    "subtitle": "Master frontend and backend development",
+    "description": "A complete bootcamp covering HTML, CSS, JavaScript, React, Node.js, databases, and deployment. Build real-world web applications from scratch.",
+    "difficulty": "INTERMEDIATE",
+    "learningObjectives": [
+      "Build responsive websites with HTML and CSS",
+      "Create interactive web applications with JavaScript",
+      "Develop modern frontends with React",
+      "Build RESTful APIs with Node.js and Express",
+      "Work with databases and authentication"
+    ],
+    "coverImageUrl": "https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+    "authorId": 1,
+    "topics": [
+      {
+        "title": "Frontend Fundamentals",
+        "description": "Learn the basics of HTML, CSS, and responsive design",
+        "orderIndex": 1,
+        "subtopics": [
+          {
+            "title": "HTML Basics",
+            "content": "# HTML Basics\n\nIntroduction to HTML5 tags, semantic markup, and document structure. Learn how to create well-structured web pages.\n\n## Key Concepts\n- **Tags**: The building blocks of HTML.\n- **Attributes**: Provide additional information about elements.\n- **Semantic HTML**: Using tags that convey meaning (e.g., `<header>`, `<article>`).\n\n```html\n<!DOCTYPE html>\n<html>\n  <head>\n    <title>My Page</title>\n  </head>\n  <body>\n    <h1>Hello World</h1>\n  </body>\n</html>\n```",
+            "orderIndex": 1
+          },
+          {
+            "title": "CSS Styling",
+            "content": "# CSS Styling\n\nMaster CSS selectors, box model, flexbox, and grid. Create beautiful responsive layouts.\n\n## The Box Model\nEvery element in web design is a rectangular box.\n\n1. Content\n2. Padding\n3. Border\n4. Margin\n\n```css\n.box {\n  width: 300px;\n  border: 15px solid green;\n  padding: 50px;\n  margin: 20px;\n}\n```",
+            "orderIndex": 2
+          },
+          {
+            "title": "Responsive Design",
+            "content": "# Responsive Design\n\nLearn media queries, mobile-first design, and cross-browser compatibility.\n\n> \"Responsive Web Design makes your web page look good on all devices.\"\n\n## Media Queries\n\n```css\n@media only screen and (max-width: 600px) {\n  body {\n    background-color: lightblue;\n  }\n}\n```",
+            "orderIndex": 3
+          }
+        ]
+      },
+      {
+        "title": "JavaScript Essentials",
+        "description": "Master JavaScript fundamentals and modern ES6+ features",
+        "orderIndex": 2,
+        "subtopics": [
+          {
+            "title": "Variables and Data Types",
+            "content": "# Variables and Data Types\n\nUnderstand JavaScript data types, variables (`let`, `const`, `var`), and type coercion.\n\n## Variable Declaration\n\n- `const`: Block-scoped, cannot be reassigned.\n- `let`: Block-scoped, can be reassigned.\n- `var`: Function-scoped (avoid using in modern JS).\n\n```javascript\nconst pi = 3.14;\nlet count = 0;\ncount++;\nconsole.log(count); // 1\n```",
+            "orderIndex": 1
+          },
+          {
+            "title": "Functions and Scope",
+            "content": "# Functions and Scope\n\nLearn function declarations, expressions, arrow functions, and closure concepts.\n\n## Arrow Functions\n\n```javascript\nconst add = (a, b) => a + b;\nconsole.log(add(2, 3)); // 5\n```",
+            "orderIndex": 2
+          },
+          {
+            "title": "Async JavaScript",
+            "content": "# Async JavaScript\n\nMaster promises, async/await, and handling asynchronous operations.\n\n```javascript\nasync function fetchData() {\n  try {\n    const response = await fetch('https://api.example.com/data');\n    const data = await response.json();\n    console.log(data);\n  } catch (error) {\n    console.error('Error:', error);\n  }\n}\n```",
+            "orderIndex": 3
+          }
+        ]
+      },
+      {
+        "title": "React Development",
+        "description": "Build modern web applications with React",
+        "orderIndex": 3,
+        "subtopics": [
+          {
+            "title": "React Components",
+            "content": "# React Components\n\nLearn functional components, JSX syntax, and component composition.\n\n```jsx\nfunction Welcome(props) {\n  return <h1>Hello, {props.name}</h1>;\n}\n```",
+            "orderIndex": 1
+          },
+          {
+            "title": "State Management",
+            "content": "# State Management\n\nMaster `useState`, `useEffect`, and state management patterns.\n\n```jsx\nimport React, { useState } from 'react';\n\nfunction Counter() {\n  const [count, setCount] = useState(0);\n\n  return (\n    <div>\n      <p>You clicked {count} times</p>\n      <button onClick={() => setCount(count + 1)}>\n        Click me\n      </button>\n    </div>\n  );\n}\n```",
+            "orderIndex": 2
+          },
+          {
+            "title": "React Router",
+            "content": "# React Router\n\nImplement client-side routing and navigation in React applications.\n\n```jsx\n<BrowserRouter>\n  <Routes>\n    <Route path=\"/\" element={<Home />} />\n    <Route path=\"about\" element={<About />} />\n  </Routes>\n</BrowserRouter>\n```",
+            "orderIndex": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Advanced CSS & SASS",
+    "subtitle": "Take your styling skills to the next level",
+    "description": "Learn advanced CSS concepts, animations, and SASS preprocessor to write maintainable and scalable styles.",
+    "difficulty": "ADVANCED",
+    "learningObjectives": [
+      "Master CSS Grid and Flexbox",
+      "Create complex animations",
+      "Use SASS for modular styling",
+      "Implement dark mode and theming"
+    ],
+    "coverImageUrl": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
+    "authorId": 2,
+    "topics": [
+      {
+        "title": "CSS Grid Mastery",
+        "description": "Deep dive into 2D layouts",
+        "orderIndex": 1,
+        "subtopics": [
+          {
+            "title": "Grid Template Areas",
+            "content": "# Grid Template Areas\n\nVisual way to define grid layouts.\n\n```css\n.container {\n  display: grid;\n  grid-template-areas:\n    \"header header\"\n    \"sidebar content\"\n    \"footer footer\";\n}\n```",
+            "orderIndex": 1
+          }
+        ]
+      }
+    ]
+  }
+]
